@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Звіт про фінансовий стан — ТОВ ФЛЬФА</title>
+    <script>
+      window.addEventListener("load", () => {
+        try { window.print(); } catch (e) {}
+      });
+    </script>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 28px; color: #111; }
+      h1 { margin: 0 0 6px; }
+      .muted { color: #555; font-size: 12px; }
+      .box { border: 1px solid #ddd; padding: 12px 14px; border-radius: 8px; margin: 14px 0; }
+      table { border-collapse: collapse; width: 100%; }
+      th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
+      th { background: #f6f6f6; }
+      .right { text-align: right; }
+      .warn { color: #a10000; font-weight: 600; }
+      @media print { .no-print { display: none; } body { margin: 0; } }
+    </style>
+  </head>
+  <body>
+    <div class="no-print muted">Згенеровано: 2026-03-16 18:30:04. Для друку: Ctrl+P / Cmd+P.</div>
+    <h1>Звіт про фінансовий стан</h1>
+    <div class="muted">Підприємство: <b>ТОВ ФЛЬФА</b> · Дата звіту: <b>2026-03-16</b></div>
+
+    <div class="box">
+      <h2>Форма №1 — Баланс (спрощено)</h2>
+      <table>
+        <tr><th>Показник</th><th class="right">Сума</th></tr>
+        <tr><td>Необоротні активи</td><td class="right">2 000.00</td></tr>
+        <tr><td>Оборотні активи</td><td class="right">1 000.00</td></tr>
+        <tr><td><b>Активи (разом)</b></td><td class="right"><b>3 000.00</b></td></tr>
+        <tr><td>Власний капітал</td><td class="right">200 000.00</td></tr>
+        <tr><td>Довгострокові зобов'язання</td><td class="right">11 111.00</td></tr>
+        <tr><td>Поточні зобов'язання</td><td class="right">222.00</td></tr>
+        <tr><td><b>Зобов'язання (разом)</b></td><td class="right"><b>11 333.00</b></td></tr>
+        <tr>
+          <td><b>Капітал + зобов'язання</b></td>
+          <td class="right"><b>211 333.00</b></td>
+        </tr>
+      </table>
+      <div class="muted" style="margin-top:8px;">
+        Перевірка балансу (Активи − (Капітал + Зобов'язання)) =
+        <span class="warn">-208 333.00</span>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Форма №2 — Фінансові результати (спрощено)</h2>
+      <table>
+        <tr><th>Показник</th><th class="right">Сума</th></tr>
+        <tr><td>Дохід (виручка)</td><td class="right">0.00</td></tr>
+        <tr><td>Собівартість реалізації</td><td class="right">0.00</td></tr>
+        <tr><td><b>Валовий прибуток</b></td><td class="right"><b>0.00</b></td></tr>
+        <tr><td>Операційні витрати</td><td class="right">0.00</td></tr>
+        <tr><td><b>Фінансовий результат (умовно)</b></td><td class="right"><b>0.00</b></td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <h2>Додаткові дані (V17–V22)</h2>
+      <table>
+        <tr><th>Показник</th><th>Опис</th><th class="right">Значення</th></tr>
+        <tr><td>V17</td><td>Термін існування підприємства (років)</td><td class="right">12</td></tr>
+        <tr><td>V18</td><td>Градація аналізу прибутків та збитків (0..5)</td><td class="right">3</td></tr>
+        <tr><td>V19</td><td>Найбільша сума отриманого і повернутого кредиту (Sk)</td><td class="right">1 200.00</td></tr>
+        <tr><td>V20</td><td>Сума запитуваного кредиту (S)</td><td class="right">333.00</td></tr>
+        <tr><td>V21</td><td>Кількість власних коштів в інвестицію (K)</td><td class="right">200.00</td></tr>
+        <tr><td>V22</td><td>Вартість власного ліквідного майна (M)</td><td class="right">1 000.00</td></tr>
+      </table>
+    </div>
+  </body>
+</html>

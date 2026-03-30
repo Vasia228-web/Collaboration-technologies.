@@ -1,0 +1,59 @@
+{
+  "next_id": 3,
+  "reports": [
+    {
+      "id": 1,
+      "company": "вася",
+      "report_date": "2026-03-16",
+      "created_at": "2026-03-16T15:42:18",
+      "updated_at": "2026-03-16T15:55:57",
+      "form1": {
+        "non_current_assets": 121212.0,
+        "current_assets": 333333.0,
+        "equity": 11111.0,
+        "long_term_liabilities": 2222.0,
+        "current_liabilities": 6666.0
+      },
+      "form2": {
+        "revenue": 0.0,
+        "cost_of_sales": 0.0,
+        "operating_expenses": 0.0
+      },
+      "extra": {
+        "v17_years": 1000,
+        "v18_grade": 3,
+        "v19_max_credit": 33333.0,
+        "v20_requested_credit": 11111.0,
+        "v21_own_investment": 3012.0,
+        "v22_liquid_assets": 5000.0
+      }
+    },
+    {
+      "id": 2,
+      "company": "ТОВ ФЛЬФА",
+      "report_date": "2026-03-16",
+      "created_at": "2026-03-16T18:29:56",
+      "updated_at": "2026-03-16T18:29:56",
+      "form1": {
+        "non_current_assets": 2000.0,
+        "current_assets": 1000.0,
+        "equity": 200000.0,
+        "long_term_liabilities": 11111.0,
+        "current_liabilities": 222.0
+      },
+      "form2": {
+        "revenue": 0.0,
+        "cost_of_sales": 0.0,
+        "operating_expenses": 0.0
+      },
+      "extra": {
+        "v17_years": 12,
+        "v18_grade": 3,
+        "v19_max_credit": 1200.0,
+        "v20_requested_credit": 333.0,
+        "v21_own_investment": 200.0,
+        "v22_liquid_assets": 1000.0
+      }
+    }
+  ]
+}
